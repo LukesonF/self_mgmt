@@ -1,51 +1,5 @@
 [
   {
-    "week": "2026-08-07",
-    "messageCount": 62,
-    "topLevelMessages": 62,
-    "threadReplies": 0,
-    "totalWords": 1141,
-    "avgWordsPerMessage": 18,
-    "channelCount": 10,
-    "topChannels": [
-      [
-        "mgmt",
-        23
-      ],
-      [
-        "ops_mgmt",
-        9
-      ],
-      [
-        "Gestão de Pedidos",
-        9
-      ],
-      [
-        "rh_operacoes",
-        8
-      ],
-      [
-        "mpdm-hello--lukas--alberto--ricardo-1",
-        5
-      ],
-      [
-        "reports",
-        2
-      ],
-      [
-        "U07G22S8MTM",
-        2
-      ],
-      [
-        "clientes_marketing",
-        2
-      ]
-    ],
-    "peakHour": 14,
-    "peopleMentionedCount": 8,
-    "questionCount": 11
-  },
-  {
     "week": "2026-08-14",
     "messageCount": 62,
     "topLevelMessages": 62,
@@ -734,5 +688,51 @@
     "peakHour": 16,
     "peopleMentionedCount": 6,
     "questionCount": 28
+  },
+  {
+    "week": "2026-12-04",
+    "messageCount": 23,
+    "topLevelMessages": 23,
+    "threadReplies": 0,
+    "totalWords": 1932,
+    "avgWordsPerMessage": 84,
+    "channelCount": 8,
+    "topChannels": [
+      [
+        "U014HM57856",
+        7
+      ],
+      [
+        "gestão_ef",
+        5
+      ],
+      [
+        "ops_mgmt",
+        4
+      ],
+      [
+        "produto_cooking_room",
+        2
+      ],
+      [
+        "rh",
+        2
+      ],
+      [
+        "mgmt",
+        1
+      ],
+      [
+        "mpdm-lukas--ricardo--paypaljoao-1",
+        1
+      ],
+      [
+        "gestão-pedidos",
+        1
+      ]
+    ],
+    "peakHour": 7,
+    "peopleMentionedCount": 4,
+    "questionCount": 3
   }
 ]
