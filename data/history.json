@@ -1,51 +1,5 @@
 [
   {
-    "week": "2026-08-21",
-    "messageCount": 40,
-    "topLevelMessages": 40,
-    "threadReplies": 0,
-    "totalWords": 1989,
-    "avgWordsPerMessage": 50,
-    "channelCount": 12,
-    "topChannels": [
-      [
-        "ops_mgmt",
-        7
-      ],
-      [
-        "rh_operacoes",
-        7
-      ],
-      [
-        "finanças",
-        5
-      ],
-      [
-        "mpdm-lukas--alberto--ricardo-1",
-        4
-      ],
-      [
-        "Gestão de Pedidos",
-        3
-      ],
-      [
-        "mgmt",
-        3
-      ],
-      [
-        "U084KD4FN5A",
-        3
-      ],
-      [
-        "reports",
-        2
-      ]
-    ],
-    "peakHour": 9,
-    "peopleMentionedCount": 7,
-    "questionCount": 10
-  },
-  {
     "week": "2026-08-28",
     "messageCount": 14,
     "topLevelMessages": 14,
@@ -734,5 +688,51 @@
     "peakHour": 12,
     "peopleMentionedCount": 5,
     "questionCount": 15
+  },
+  {
+    "week": "2026-12-18",
+    "messageCount": 74,
+    "topLevelMessages": 74,
+    "threadReplies": 0,
+    "totalWords": 5080,
+    "avgWordsPerMessage": 69,
+    "channelCount": 13,
+    "topChannels": [
+      [
+        "ops_mgmt",
+        36
+      ],
+      [
+        "gestão_ef",
+        11
+      ],
+      [
+        "U014HM57856",
+        8
+      ],
+      [
+        "produto_cooking_room",
+        5
+      ],
+      [
+        "rh_operacoes",
+        2
+      ],
+      [
+        "mgmt",
+        2
+      ],
+      [
+        "U0AHVC7PEC8",
+        2
+      ],
+      [
+        "U0AH517JCN8",
+        2
+      ]
+    ],
+    "peakHour": 13,
+    "peopleMentionedCount": 5,
+    "questionCount": 25
   }
 ]
