@@ -1,51 +1,5 @@
 [
   {
-    "week": "2026-08-28",
-    "messageCount": 14,
-    "topLevelMessages": 14,
-    "threadReplies": 0,
-    "totalWords": 83,
-    "avgWordsPerMessage": 6,
-    "channelCount": 9,
-    "topChannels": [
-      [
-        "ops_mgmt",
-        3
-      ],
-      [
-        "rh",
-        3
-      ],
-      [
-        "rh_operacoes",
-        2
-      ],
-      [
-        "mpdm-paypaljoao--alberto--lukas-1",
-        1
-      ],
-      [
-        "U084KD4FN5A",
-        1
-      ],
-      [
-        "reports",
-        1
-      ],
-      [
-        "gestão-pedidos",
-        1
-      ],
-      [
-        "clientes_marketing",
-        1
-      ]
-    ],
-    "peakHour": 21,
-    "peopleMentionedCount": 4,
-    "questionCount": 4
-  },
-  {
     "week": "2026-09-04",
     "messageCount": 30,
     "topLevelMessages": 30,
@@ -734,5 +688,51 @@
     "peakHour": 13,
     "peopleMentionedCount": 5,
     "questionCount": 25
+  },
+  {
+    "week": "2026-12-25",
+    "messageCount": 152,
+    "topLevelMessages": 152,
+    "threadReplies": 0,
+    "totalWords": 5064,
+    "avgWordsPerMessage": 33,
+    "channelCount": 62,
+    "topChannels": [
+      [
+        "ops_mgmt",
+        20
+      ],
+      [
+        "mgmt",
+        19
+      ],
+      [
+        "gestão_ef",
+        17
+      ],
+      [
+        "clientes",
+        8
+      ],
+      [
+        "produto_cooking_room",
+        6
+      ],
+      [
+        "rh",
+        6
+      ],
+      [
+        "produto_compras",
+        5
+      ],
+      [
+        "produto_compras-receber-recolher",
+        4
+      ]
+    ],
+    "peakHour": 17,
+    "peopleMentionedCount": 6,
+    "questionCount": 35
   }
 ]
